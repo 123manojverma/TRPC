@@ -1,0 +1,21 @@
+{
+  "name": "trpc",
+  "version": "1.0.0",
+  "description": "rpc = remote procedure call",
+  "main": "index.js",
+  "type": "module",
+  "types": "index.d.ts",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node ./dist/server/index.js",
+    "dev": "npm run build && npm run start"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@trpc/client": "^11.7.0",
+    "@trpc/server": "^11.7.0",
+    "zod": "^4.1.12"
+  }
+}
